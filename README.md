@@ -1,6 +1,6 @@
 **Tech Enthusiast | Problem Solver | Builder | Gamer | Explorer**
 
-I'm a Senior Product Support Specialist based in Georgia with a background in enterprise software, cybersecurity, technical troubleshooting, and client success.
+I'm a Senior Product Support Specialist based in Georgia with a background in enterprise software, technical troubleshooting, and client success.
 
 I'm passionate about technology, solving complex problems, and finding creative ways to make everyday tasks easier. Whether I'm investigating software defects, automating workflows, or building an application from scratch, I enjoy figuring out how things work and how to make them better.
 
@@ -48,7 +48,7 @@ When I'm not troubleshooting software or working on my latest side project, you'
 - I enjoy building things just as much as figuring out why they're broken.
 - A simple idea can quickly turn into an entire application.
 - There's always another project on my to-do list.
-- I believe there's almost always a way to automate a repetitive task.
+- With the right access, almost any repetitive task can be automated.
 - I probably have more browser tabs open than I should.
 
 ##  My Philosophy
