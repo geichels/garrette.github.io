@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garrett Eichels</title>
+<meta name="description" content="About Garrett Eichels and the tools Garrett has built.">
+<style>
+  :root { --bg:#f7f8fa; --card:#fff; --text:#1c2330; --muted:#5a6475; --accent:#2457d6; --line:#e2e6ee; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#10141b; --card:#181e28; --text:#e8ecf3; --muted:#a3adbd; --accent:#82a8ff; --line:#2a3242; }
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; font:17px/1.6 system-ui, "Segoe UI", sans-serif; background:var(--bg); color:var(--text); }
+  main, header, footer { max-width:860px; margin:0 auto; padding:0 20px; }
+  header { padding-top:72px; }
+  h1 { font-size:clamp(2.2rem, 7vw, 3.4rem); line-height:1.1; margin:0 0 8px; }
+  h2 { margin:56px 0 16px; font-size:1.5rem; }
+  h3 { margin:0 0 8px; font-size:1.15rem; }
+  .tagline { color:var(--accent); font-weight:600; margin:0 0 20px; }
+  nav { display:flex; flex-wrap:wrap; gap:20px; margin-top:24px; padding-bottom:20px; border-bottom:1px solid var(--line); }
+  a { color:var(--accent); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:22px; }
+  .card ul { padding-left:20px; margin-bottom:0; }
+  .role { color:var(--muted); margin:0; }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; padding:0; list-style:none; }
+  .tags li { background:var(--card); border:1px solid var(--line); border-radius:999px; padding:4px 14px; font-size:.95rem; }
+  .wide { grid-column:1 / -1; }
+  .shots { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:16px; margin-top:20px; }
+  figure { margin:0; }
+  figure img { display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:8px; }
+  .same-size img { aspect-ratio:4 / 3; object-fit:cover; object-position:top center; }
+  figcaption { color:var(--muted); font-size:.9rem; margin-top:6px; }
+  footer { color:var(--muted); font-size:.9rem; padding-top:56px; padding-bottom:32px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Garrett Eichels</h1>
+  <p class="tagline">Technical support &middot; Client success &middot; Builder of useful tools</p>
+  <p>I'm a technical support and client success professional based in Winder, Georgia, with experience across healthcare and technology. I like digging into tricky problems, explaining them clearly and getting fixes that stick. I also build tools that make life easier, whether that's helping a volunteer crew know where to be or helping sellers improve their Amazon listings.</p>
+  <nav>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="https://www.linkedin.com/in/garrett-eichels/" target="_blank" rel="noopener">LinkedIn</a>
+  </nav>
+</header>
+
+<main>
+  <section id="projects">
+    <h2>What I've built</h2>
+    <div class="grid">
+      <article class="card wide">
+        <h3>DCTV Schedule Finder for Dragon Con</h3>
+        <p>A web page where members of the DCTV team at Dragon Con in Atlanta can search for their own schedule. It runs from a Google Sheet.</p>
+        <ul>
+          <li>Shows each time slot, where to be and what to do</li>
+          <li>Emails a team member when one of their times changes</li>
+        </ul>
+        <div class="shots same-size">
+          <figure>
+            <a href="images/dctv-search.png" target="_blank"><img src="images/dctv-search.png" alt="DCTV volunteer schedule search screen" loading="lazy"></a>
+            <figcaption>Search by volunteer name</figcaption>
+          </figure>
+          <figure>
+            <a href="images/dctv-schedule.png" target="_blank"><img src="images/dctv-schedule.png" alt="A volunteer's schedule with names blocked out" loading="lazy"></a>
+            <figcaption>Personal schedule (names removed)</figcaption>
+          </figure>
+        </div>
+      </article>
+      <article class="card wide">
+        <h3>Creative/Content Compliance Checker</h3>
+        <p>A toolkit for checking an Amazon listing before it is published.</p>
+        <ul>
+          <li><strong>Creative Asset Review:</strong> checks listing images and A+ assets for risky text, claims and visual issues, and suggests fixes</li>
+          <li><strong>Content Compliance:</strong> flags prohibited claims, promotional language, formatting problems and length limits in listing copy</li>
+          <li><strong>Competitive Research:</strong> looks up an Amazon listing and shows its key details</li>
+        </ul>
+        <div class="shots">
+          <figure>
+            <a href="images/checker-home.png" target="_blank"><img src="images/checker-home.png" alt="Compliance Checker home screen with its three tools" loading="lazy"></a>
+            <figcaption>Home</figcaption>
+          </figure>
+          <figure>
+            <a href="images/checker-creative.png" target="_blank"><img src="images/checker-creative.png" alt="Creative Asset Review screen with image upload" loading="lazy"></a>
+            <figcaption>Creative Asset Review</figcaption>
+          </figure>
+          <figure>
+            <a href="images/checker-content.png" target="_blank"><img src="images/checker-content.png" alt="Content Compliance screen with listing text fields" loading="lazy"></a>
+            <figcaption>Content Compliance</figcaption>
+          </figure>
+          <figure>
+            <a href="images/checker-research.png" target="_blank"><img src="images/checker-research.png" alt="Competitive Research screen with a listing link field" loading="lazy"></a>
+            <figcaption>Competitive Research</figcaption>
+          </figure>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="card">
+      <h3>Senior Product Support Specialist, Aderant</h3>
+      <p class="role">April 2025 &ndash; present &middot; at Aderant since January 2021</p>
+      <ul>
+        <li>Subject matter expert for BillBlast, Onyx, iTimekeep and Stridyn Analytics</li>
+        <li>Investigate complex defects and work with Development to test and validate fixes</li>
+        <li>Reduced inbound case submissions by 40% by using AI tools to find and fill documentation gaps</li>
+      </ul>
+    </div>
+    <p>Before that, I handled EDI, ERA and EFT enrollment and implementations at Sarnova and Formativ Health.</p>
+    <p>I studied Cyber Security at Franklin University and Columbus State Community College.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="tags">
+      <li>Application troubleshooting</li><li>QA and testing</li><li>Technical documentation</li>
+      <li>Training and onboarding</li><li>Customer communication</li><li>SQL</li><li>XML</li>
+      <li>JavaScript</li><li>Salesforce</li><li>Jira</li><li>Microsoft Azure</li><li>AWS fundamentals</li>
+    </ul>
+  </section>
+</main>
+
+<footer>&copy; 2026 Garrett Eichels</footer>
+</body>
+</html>
