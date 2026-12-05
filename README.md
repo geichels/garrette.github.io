@@ -35,7 +35,6 @@ I enjoy building practical applications that solve real-world problems, includin
 When I'm not troubleshooting software or working on my latest side project, you'll probably find me:
 
 - 🎮 Playing PC games with friends
-- 🐉 Volunteering with Dragon Con TV (DCTV)
 - ✈️ Traveling and exploring new destinations
 - 🥾 Hiking and enjoying the outdoors
 - 🎣 Fishing, boating, or relaxing by the water
