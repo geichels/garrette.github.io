@@ -56,6 +56,17 @@
   #theme-toggle { width:30px; height:30px; padding:0; line-height:1; font-size:.9rem; background:transparent; border:1px solid var(--border); border-radius:50%; cursor:pointer; filter:grayscale(1); }
   #theme-toggle:hover { border-color:var(--primary); }
   #theme-toggle[hidden] { display:none; }
+  section { scroll-margin-top:16px; }
+  .three { display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:16px; }
+  .three p, .stat p { margin:0; }
+  .icon { font-size:1.5rem; filter:grayscale(1); }
+  .stats { margin-top:40px; text-align:center; }
+  .stats { grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); }
+  .stat strong { display:block; color:var(--primary); font-size:1.7rem; line-height:1.2; }
+  .badge { display:inline-block; background:var(--tag-background); color:var(--tag-text); border:1px solid var(--tag-border); border-radius:999px; padding:1px 12px; font-size:.8rem; }
+  .subtitle { color:var(--primary); font-weight:600; margin:0; }
+  .split { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:0 24px; }
+  h4 { color:var(--heading); margin:16px 0 8px; font-size:1rem; }
 </style>
 <script>
   // Use the visitor's saved choice; otherwise follow their device setting.
@@ -97,16 +108,18 @@
       <a href="#about">About Me</a>
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
       <button type="button" id="theme-toggle" hidden></button>
     </nav>
   </div>
   <div class="hero" id="top">
     <p class="eyebrow">Hey there, I'm</p>
     <h1>Garrett Eichels.</h1>
-    <p class="tagline">Tech Enthusiast. Problem Solver. Builder.</p>
-    <p>Exploring technology, building practical applications, and finding better ways to solve everyday problems.</p>
+    <p class="tagline">Problem Solver. Technology Enthusiast. Solution Builder.</p>
+    <p>I bridge the gap between technology and everyday challenges by building practical applications, automating workflows and finding smarter ways to get things done.</p>
     <div class="actions">
       <a class="button primary" href="#projects">View my projects</a>
+      <a class="button" href="resume.html">View my résumé</a>
       <a class="button" href="https://github.com/geichels" target="_blank" rel="noopener">GitHub profile</a>
       <a class="button" href="https://www.linkedin.com/in/garrett-eichels/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
@@ -114,86 +127,52 @@
 </header>
 
 <main>
+  <section id="highlights" class="three stats" aria-label="What I focus on">
+    <div class="card stat"><strong>Build</strong><p>Custom Applications</p></div>
+    <div class="card stat"><strong>Automate</strong><p>Everyday Workflows</p></div>
+    <div class="card stat"><strong>Solve</strong><p>Complex Technical Challenges</p></div>
+    <div class="card stat"><strong>Explore</strong><p>Emerging Technologies</p></div>
+  </section>
+
   <section id="about">
     <h2>About Me</h2>
-    <p>I'm a Senior Product Support Specialist based in Georgia with a background in enterprise software, technical troubleshooting and client success.</p>
-    <p>I'm passionate about technology, solving complex problems and finding creative ways to make everyday tasks easier. Whether I'm investigating software defects, automating workflows or building an application from scratch, I enjoy figuring out how things work and how to make them better.</p>
-    <h3 class="group">Beyond the keyboard</h3>
-    <div class="grid">
-      <div class="card">
-        <h3>When I'm not troubleshooting</h3>
-        <ul>
-          <li>Playing PC games with friends</li>
-          <li>Traveling and exploring new destinations with my wife</li>
-          <li>Hiking and enjoying the outdoors</li>
-          <li>Fishing or relaxing by the water</li>
-          <li>Discovering new restaurants and local food spots</li>
-          <li>Spending time with my dog Boo</li>
-          <li>Taking on DIY projects and tinkering with technology</li>
-          <li>Finding another excuse to upgrade my computer setup</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>A few fun facts</h3>
-        <ul>
-          <li>I enjoy building things just as much as figuring out why they're broken.</li>
-          <li>A simple idea can quickly turn into an entire application.</li>
-          <li>There's always another project on my to-do list.</li>
-          <li>I believe there's almost always a way to automate a repetitive task.</li>
-          <li>I probably have more browser tabs open than I should.</li>
-        </ul>
-      </div>
-    </div>
-    <p><strong>My philosophy:</strong> Stay curious, keep learning, embrace new challenges and never stop building. Technology should make life easier, but there's nothing wrong with having a little fun along the way!</p>
+    <p>I'm a technology-driven problem solver based in Georgia with a professional background in enterprise software, technical troubleshooting, software testing and process improvement.</p>
+    <p>Currently, I work as a Senior Product Support Specialist, where I investigate complex technical issues, collaborate with development teams and help improve the overall software experience.</p>
+    <p>Outside of my day-to-day role, I enjoy building applications, exploring emerging technologies, experimenting with AI and finding ways to automate repetitive processes. I'm particularly interested in turning everyday frustrations into practical, user-friendly solutions.</p>
+    <p>I'm naturally curious about how things work, why they break and how they can be made better. Whether it's troubleshooting enterprise software or building something from scratch, I'm always looking for opportunities to learn, improve and create.</p>
   </section>
 
-  <section id="experience">
-    <h2>Experience</h2>
-    <div class="card">
-      <h3>Senior Product Support Specialist, Aderant</h3>
-      <p class="role">April 2025 &ndash; present &middot; at Aderant since January 2021</p>
-      <ul>
-        <li>Subject matter expert across multiple enterprise software applications.</li>
-        <li>Investigate complex technical issues and collaborate with Development to test and validate software fixes.</li>
-        <li>Utilize SQL, XML, and JavaScript for troubleshooting, testing, and configuration validation.</li>
-        <li>Reduced inbound case submissions by 40% through AI-assisted documentation and knowledge management.</li>
-        <li>Develop technical documentation, improve workflows, and support software releases.</li>
-      </ul>
+  <section id="services">
+    <h2>What I Do</h2>
+    <div class="three">
+      <div class="card"><div class="icon" aria-hidden="true">🔍</div><h3>Technical Problem Solving</h3><p>Investigating complex software issues and identifying root causes.</p></div>
+      <div class="card"><div class="icon" aria-hidden="true">💻</div><h3>Application Development</h3><p>Building practical, user-friendly applications that solve real-world problems.</p></div>
+      <div class="card"><div class="icon" aria-hidden="true">⚙️</div><h3>Workflow Automation</h3><p>Reducing repetitive tasks and improving operational efficiency.</p></div>
+      <div class="card"><div class="icon" aria-hidden="true">🤖</div><h3>AI &amp; Emerging Technology</h3><p>Exploring practical applications of AI and integrating it into existing workflows.</p></div>
+      <div class="card"><div class="icon" aria-hidden="true">✅</div><h3>Software Testing &amp; QA</h3><p>Identifying defects, validating fixes and improving software reliability.</p></div>
+      <div class="card"><div class="icon" aria-hidden="true">📊</div><h3>Data &amp; Analytics</h3><p>Using data to identify issues, uncover trends and support better decisions.</p></div>
     </div>
-    <p>Previously, I worked in healthcare technology at Sarnova and Formativ Health, specializing in electronic data integrations, system implementations, and technical configurations.</p>
-    <p>I studied Cybersecurity at Franklin University and Columbus State Community College.</p>
-  </section>
-
-  <section id="skills">
-    <h2>Skills &amp; Technologies</h2>
-    <h3 class="group">Development &amp; Databases</h3>
-    <ul class="tags">
-      <li>SQL</li><li>JavaScript</li><li>XML</li><li>HTML</li><li>CSS</li>
-    </ul>
-    <h3 class="group">Technical Support &amp; QA</h3>
-    <ul class="tags">
-      <li>Application Troubleshooting</li><li>Defect Investigation</li><li>Software Testing</li><li>Fix Validation</li><li>Technical Documentation</li>
-    </ul>
-    <h3 class="group">AI &amp; Automation</h3>
-    <ul class="tags">
-      <li>AI-Assisted Development</li><li>Workflow Automation</li><li>ChatGPT</li><li>Claude</li><li>Forethought</li>
-    </ul>
-    <h3 class="group">Platforms &amp; Tools</h3>
-    <ul class="tags">
-      <li>GitHub</li><li>Salesforce</li><li>Jira</li><li>Google Apps Script</li>
-    </ul>
-    <h3 class="group">Cloud &amp; Cybersecurity</h3>
-    <ul class="tags">
-      <li>Microsoft Azure</li><li>AWS Fundamentals</li><li>Active Directory</li><li>Security Risk Management</li><li>Digital Forensics</li>
-    </ul>
   </section>
 
   <section id="projects">
-    <h2>What I've Built</h2>
+    <h2>Featured Projects</h2>
     <div class="grid">
       <article class="card wide">
+        <span class="badge">Personal Project</span>
         <h3>DCTV Volunteer Schedule</h3>
-        <p>A volunteer scheduling app using Google Sheets and Google Apps Script. Volunteers can search by name to see their shifts, roles, locations, and who they’ll be working with. When a coordinator reassigns a shift, the app emails both volunteers with the details and a link to check their current assignments. The schedule stays read-only on the web, so coordinators can manage updates from one spreadsheet.</p>
+        <p class="subtitle">Volunteer Scheduling &amp; Workflow Automation</p>
+        <p>A centralized scheduling application that simplifies volunteer coordination, gives easy access to shift assignments and automates schedule change notifications.</p>
+        <p><strong>Problem it solves:</strong> volunteers need to know where to be and when, even after shifts change.</p>
+        <div class="split">
+          <div>
+            <h4>Key features</h4>
+            <ul><li>Volunteer search</li><li>Automated email notifications</li><li>Centralized schedule management</li><li>Read-only schedule access</li></ul>
+          </div>
+          <div>
+            <h4>Technologies</h4>
+            <ul class="tags"><li>Google Apps Script</li><li>Google Sheets</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </div>
+        </div>
         <div class="shots same-size">
           <figure>
             <a href="images/dctv-search.png" target="_blank"><img src="images/dctv-search.png" alt="DCTV volunteer schedule search screen" loading="lazy"></a>
@@ -206,19 +185,25 @@
         </div>
       </article>
       <article class="card wide">
+        <span class="badge">Personal Project</span>
         <h3>Creative/Content Compliance Checker</h3>
-        <p>A comprehensive toolkit designed to evaluate Amazon listing images and content before publication. It conducts competitor research, identifies strengths and weaknesses, and provides actionable recommendations for improving listing performance.</p>
-        <p>The toolkit helps optimize client images and content by ensuring customers receive the information they need to make confident, informed purchasing decisions. It also identifies ineffective design choices, messaging, and content strategies used by competitors, helping avoid similar mistakes while creating more compelling, informative, and competitive Amazon listings.</p>
-        <ul>
-          <li><strong>Dashboard & Analytics:</strong> is your starting point for checking Amazon listings, with quick access to each tool and a live dashboard of your reviews, issues found and competitor grades in this browser.</li>
-          <li><strong>Creative Asset Review:</strong> checks listing images and A+ assets for risky text, claims and visual issues, and suggests fixes</li>
-          <li><strong>Content Compliance:</strong> flags prohibited claims, promotional language, formatting problems and length limits in listing copy</li>
-          <li><strong>Competitive Research:</strong> looks up an Amazon listing and shows its key details</li>
-        </ul>
+        <p class="subtitle">Amazon Listing Optimization &amp; Compliance</p>
+        <p>A centralized toolkit for evaluating Amazon listing content and creative assets before publication, identifying compliance risks and recommending improvements.</p>
+        <p><strong>Problem it solves:</strong> catches risky claims, weak content and creative issues before a listing goes live.</p>
+        <div class="split">
+          <div>
+            <h4>Key features</h4>
+            <ul><li>Dashboard &amp; analytics</li><li>Creative asset evaluation</li><li>Content compliance review</li><li>Competitive research</li></ul>
+          </div>
+          <div>
+            <h4>Focus areas</h4>
+            <ul class="tags"><li>E-commerce</li><li>Data analysis</li><li>Process automation</li><li>Content optimization</li></ul>
+          </div>
+        </div>
         <div class="shots">
           <figure>
             <a href="images/checker-home.png" target="_blank"><img src="images/checker-home.png" alt="Compliance Checker home screen with its three tools" loading="lazy"></a>
-            <figcaption>Dashboard & Analytics</figcaption>
+            <figcaption>Dashboard &amp; Analytics</figcaption>
           </figure>
           <figure>
             <a href="images/checker-creative.png" target="_blank"><img src="images/checker-creative.png" alt="Creative Asset Review screen with image upload" loading="lazy"></a>
@@ -237,6 +222,92 @@
     </div>
   </section>
 
+  <section id="experience">
+    <h2>Professional Experience</h2>
+    <div class="card">
+      <h3>Senior Product Support Specialist, Aderant</h3>
+      <p class="role">April 2025 &ndash; present &middot; at Aderant since January 2021</p>
+      <ul>
+        <li>Subject matter expert across multiple enterprise software applications.</li>
+        <li>Investigate complex technical issues and collaborate with Development to test and validate software fixes.</li>
+        <li>Utilize SQL, XML, and JavaScript for troubleshooting, testing, and configuration validation.</li>
+        <li>Reduced inbound case submissions by 40% through AI-assisted documentation and knowledge management.</li>
+        <li>Develop technical documentation, improve workflows, and support software releases.</li>
+      </ul>
+    </div>
+    <p>Previously, I worked in healthcare technology at Sarnova and Formativ Health, specializing in electronic data integrations, system implementations, and technical configurations.</p>
+    <p>I studied Cybersecurity at Franklin University and Columbus State Community College.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills &amp; Technologies</h2>
+    <h3 class="group">Development &amp; Data</h3>
+    <ul class="tags"><li>SQL</li><li>JavaScript</li><li>XML</li><li>HTML</li><li>CSS</li><li>Google Apps Script</li></ul>
+    <h3 class="group">Software Support &amp; Engineering</h3>
+    <ul class="tags"><li>Enterprise Software</li><li>Root Cause Analysis</li><li>Defect Investigation</li><li>Technical Troubleshooting</li></ul>
+    <h3 class="group">Quality Assurance</h3>
+    <ul class="tags"><li>Software Testing</li><li>Defect Reproduction</li><li>Fix Validation</li><li>Release Support</li></ul>
+    <h3 class="group">AI &amp; Automation</h3>
+    <ul class="tags"><li>AI-Assisted Development</li><li>Workflow Automation</li><li>AI Integration</li><li>Knowledge Management</li></ul>
+    <h3 class="group">Platforms &amp; Tools</h3>
+    <ul class="tags"><li>GitHub</li><li>Salesforce</li><li>Jira</li><li>ChatGPT</li><li>Claude</li><li>Forethought</li></ul>
+    <h3 class="group">Cloud &amp; Cybersecurity</h3>
+    <ul class="tags"><li>Microsoft Azure</li><li>AWS Fundamentals</li><li>Active Directory</li><li>Security Risk Management</li><li>Digital Forensics</li></ul>
+    <h3 class="group">Business &amp; Operations</h3>
+    <ul class="tags"><li>Process Improvement</li><li>Technical Documentation</li><li>Cross-Functional Collaboration</li><li>Client Success</li></ul>
+  </section>
+
+  <section id="exploring">
+    <h2>Currently Exploring</h2>
+    <div class="three">
+      <div class="card"><h3>Artificial Intelligence</h3><p>Practical AI applications and integrations</p></div>
+      <div class="card"><h3>Application Development</h3><p>Building lightweight web-based tools</p></div>
+      <div class="card"><h3>Automation</h3><p>Reducing manual work through smarter workflows</p></div>
+      <div class="card"><h3>Data Analytics</h3><p>Turning information into actionable insights</p></div>
+      <div class="card"><h3>Emerging Technology</h3><p>Experimenting with new tools and technologies</p></div>
+    </div>
+  </section>
+
+  <section id="beyond">
+    <h2>Life Beyond the Keyboard</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Outside of Tech</h3>
+        <ul>
+          <li>Playing PC games with friends</li>
+          <li>Traveling and exploring new destinations with my wife</li>
+          <li>Hiking and enjoying the outdoors</li>
+          <li>Fishing or relaxing by the water</li>
+          <li>Discovering new restaurants and local food spots</li>
+          <li>Spending time with my dog Boo</li>
+          <li>Taking on DIY projects and tinkering with technology</li>
+          <li>Finding another excuse to upgrade my computer setup</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>A Few Things About Me</h3>
+        <ul>
+          <li>I enjoy building things just as much as figuring out why they're broken.</li>
+          <li>A simple idea can quickly turn into an entire application.</li>
+          <li>There's always another project on my to-do list.</li>
+          <li>I believe there's almost always a way to automate a repetitive task.</li>
+          <li>I probably have more browser tabs open than I should.</li>
+        </ul>
+      </div>
+    </div>
+    <p><strong>My philosophy:</strong> Stay curious, keep learning, embrace new challenges and never stop building. Technology should make life easier, but there's nothing wrong with having a little fun along the way!</p>
+  </section>
+
+  <section id="contact">
+    <h2>Let's Connect.</h2>
+    <p>I'm always interested in exploring new technologies, sharing ideas, collaborating on interesting projects and finding better ways to solve problems.</p>
+    <p>Whether you want to talk tech, discuss a project or simply connect, feel free to reach out.</p>
+    <div class="actions">
+      <a class="button primary" href="https://www.linkedin.com/in/garrett-eichels/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      <a class="button" href="https://github.com/geichels" target="_blank" rel="noopener">GitHub</a>
+      <a class="button" href="resume.html">Résumé</a>
+    </div>
+  </section>
 </main>
 
 <footer>&copy; 2026 Garrett Eichels</footer>
